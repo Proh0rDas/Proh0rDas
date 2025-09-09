@@ -1,16 +1,15 @@
-## Hi there 👋
+## **Hi there, I'm Prohor <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="15px">**
 
-<!--
-**Proh0rDas/Proh0rDas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Just passing by 👻**
+- **Creating new things and having fun 🚀**
 
-Here are some ideas to get you started:
+## 📱 **My Socials**
+- [Telegram](https://t.me/https://Prohor_Das)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  🐙 **Stats**
+
+![github stats](https://github-readme-stats.vercel.app/api?username=Proh0rDas&show_icons=true&theme=tokyonight)
+
+![top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Proh0rDas&show_icons=true&theme=tokyonight&layout=compact)
+
+![Wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=Proh0rDas&theme=tokyonight)
