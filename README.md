@@ -11,5 +11,3 @@
 ![github stats](https://github-readme-stats.vercel.app/api?username=Proh0rDas&show_icons=true&theme=tokyonight)
 
 ![top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Proh0rDas&show_icons=true&theme=tokyonight&layout=compact)
-
-![Wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=Proh0rDas&theme=tokyonight)
